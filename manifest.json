@@ -1,0 +1,1 @@
+{"version":6,"generatedAt":"2026-12-05T18:47:26","dataThrough":"2026-12-01T17:18:00","sources":["parking_sfmta"],"files":{"riskGrid":"risk_grid.json","sweeping":"sweeping.json","meters":"meters.json","regulations":"regulations.json","detailsDir":"details","curbDir":"curb","violationIndex":"violation_index.json","insights":"insights.json"}}
